@@ -18,7 +18,5 @@ A beginner-friendly AI chatbot project that answers user questions and demonstra
 
 ## ▶️ How to Run
 
-If using Python:
-
 ```bash
 python app.py
